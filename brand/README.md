@@ -14,7 +14,6 @@ the tick lands. The tick is a drawn, tapered shape rather than an even stroke.
 | `lockup-horizontal-light.svg` | Mark and wordmark side by side, for light grounds. |
 | `lockup-stacked.svg` | Mark above the wordmark, for dark grounds. |
 | `avatar-512.png` | GitHub organisation avatar, 512 × 512. |
-| `readme-hero.png` | Banner for the top of the readmes, 1280 × 640 at double density. |
 | `social-card.png` | Link preview, 1200 × 630. |
 
 The lockup text is converted to outlines, so the lockups need no font. They are
